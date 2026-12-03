@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Vitalik Hakim&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 116, Total Commits  (last year) : 166, Total PRs: 101, Total Issues: 10, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 116, Total Commits  (last year) : 171, Total PRs: 103, Total Issues: 10, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 86.25666079506308;
+        stroke-dashoffset: 85.46905955253007;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >166</text>
+      >171</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >101</text>
+      >103</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
