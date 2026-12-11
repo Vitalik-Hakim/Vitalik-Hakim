@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Vitalik Hakim&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 116, Total Commits  (last year) : 237, Total PRs: 111, Total Issues: 10, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 116, Total Commits  (last year) : 237, Total PRs: 111, Total Issues: 10, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >15</text>
+      >14</text>
     </g>
   </g>
     </svg>
